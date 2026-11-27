@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi I'm Nabeel 👋
+I'm a Software Engineer with experience in full-stack development, test automation and quality engineering. I enjoy building reliable software, solving complex problems and learning new technologies.
 
-<!--
-**Nabeel626/Nabeel626** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+ - 💻 Former Software Engineer at Accenture
+ - 🌱 Experienced with Full-Stack Development, APIs and Test Automation
+ - 🧪 Strong background in Quality Assurance, Automation Testing and Debugging
+ - 🤖 Interested in AI-assisted software development and modern engineering practices
+ - 📍 Based in London, UK
+ - 🎯 Currently seeking Software Engineer, Full-Stack Engineer, QA Automation Engineer and SDET opportunities
 
-Here are some ideas to get you started:
+## 🛠️ Technologies & Tools
+### Languages
+- Java
+- JavaScript
+- TypeScript
+- Python
+- SQL
+- Scala
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Frontend
+- React
+- HTML
+- CSS
+- SCSS
+
+### Backend
+- Node.js
+- REST APIs
+- Java
+- Scala
+
+### Databases
+- MongoDB
+- SQL
+
+### Testing & QA
+- Playwright
+- Cypress
+- Selenium
+- Cucumber
+- ScalaTest
+- Postman
+- Gatling
+
+### Dev Tools
+- Git
+- GitHub
+- Azure DevOps
+- CI/CD
+
+## 📫 Connect With Me
+ - LinkedIn: https://www.linkedin.com/in/nabeel-iqbal-khan-050/
+ - Email: nabeel92914@outlook.com
